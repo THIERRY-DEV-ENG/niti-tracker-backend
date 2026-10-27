@@ -15,7 +15,7 @@ Backend for Niti Tracker, an attendance management system for organisations that
 - JDK 17 or newer
 - PostgreSQL 18
 - Postman
-- An editor or IDE for Java (this project was built in Antigravity IDE, VS Code also works)
+- An editor or IDE for Java (e.g. VS Code or IntelliJ IDEA)
 
 ### How to run
 
