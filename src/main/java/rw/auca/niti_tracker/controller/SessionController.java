@@ -1,0 +1,64 @@
+package rw.auca.niti_tracker.controller;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+import rw.auca.niti_tracker.entity.Session;
+import rw.auca.niti_tracker.service.SessionService;
+
+import java.util.List;
+import java.util.Optional;
+import java.util.UUID;
+
+@RestController
+@RequestMapping("/api/sessions")
+public class SessionController {
+
+    private final SessionService sessionService;
+
+    public SessionController(SessionService sessionService) {
+        this.sessionService = sessionService;
+    }
+
+    @PostMapping("/save")
+    public ResponseEntity<String> saveSession(@RequestBody Session session) {
+        String message = sessionService.saveSession(session);
+        return new ResponseEntity<>(message, HttpStatus.CREATED);
+    }
+
+    @GetMapping("/all")
+    public ResponseEntity<List<Session>> getAllSessions() {
+        return ResponseEntity.ok(sessionService.getAllSessions());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getSessionById(@PathVariable UUID id) {
+        Optional<Session> session = sessionService.getSessionById(id);
+        if (session.isPresent()) {
+            return ResponseEntity.ok(session.get());
+        } else {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                    .body("The session with that id does not exist");
+        }
+    }
+
+    @PutMapping("/update/{id}")
+    public ResponseEntity<String> updateSession(@PathVariable UUID id, @RequestBody Session session) {
+        String message = sessionService.updateSession(id, session);
+        if (message.equals("Session updated successfully")) {
+            return ResponseEntity.ok(message);
+        } else {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
+        }
+    }
+
+    @DeleteMapping("/delete/{id}")
+    public ResponseEntity<String> deleteSession(@PathVariable UUID id) {
+        String message = sessionService.deleteSession(id);
+        if (message.equals("Session deleted successfully")) {
+            return ResponseEntity.ok(message);
+        } else {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
+        }
+    }
+}
