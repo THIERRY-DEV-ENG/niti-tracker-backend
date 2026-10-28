@@ -11,14 +11,14 @@
         @GeneratedValue(strategy = GenerationType.UUID)
         private UUID id;
 
-        private int roomNumber;
+        private Integer roomNumber;
 
         private String name;
 
         public Venue() {
         }
 
-        public Venue(int roomNumber, String name) {
+        public Venue(Integer roomNumber, String name) {
             this.roomNumber = roomNumber;
             this.name = name;
         }
@@ -31,11 +31,11 @@
             this.id = id;
         }
 
-        public int getRoomNumber() {
+        public Integer getRoomNumber() {
             return roomNumber;
         }
 
-        public void setRoomNumber(int roomNumber) {
+        public void setRoomNumber(Integer roomNumber) {
             this.roomNumber = roomNumber;
         }
 

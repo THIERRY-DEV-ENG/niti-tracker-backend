@@ -2,6 +2,8 @@ package rw.auca.niti_tracker.service;
 
 import org.springframework.stereotype.Service;
 import rw.auca.niti_tracker.entity.Session;
+import rw.auca.niti_tracker.repository.MemberGroupRepository;
+import rw.auca.niti_tracker.repository.OrganizerRepository;
 import rw.auca.niti_tracker.repository.SessionRepository;
 
 import java.util.List;
@@ -12,12 +14,24 @@ import java.util.UUID;
 public class SessionService {
 
     private final SessionRepository sessionRepository;
+    private final MemberGroupRepository memberGroupRepository;
+    private final OrganizerRepository organizerRepository;
 
-    public SessionService(SessionRepository sessionRepository) {
+    public SessionService(SessionRepository sessionRepository,
+                          MemberGroupRepository memberGroupRepository,
+                          OrganizerRepository organizerRepository) {
         this.sessionRepository = sessionRepository;
+        this.memberGroupRepository = memberGroupRepository;
+        this.organizerRepository = organizerRepository;
     }
 
     public String saveSession(Session session) {
+        if (session.getMemberGroup() != null && session.getMemberGroup().getId() != null) {
+            memberGroupRepository.findById(session.getMemberGroup().getId()).ifPresent(session::setMemberGroup);
+        }
+        if (session.getOrganizer() != null && session.getOrganizer().getId() != null) {
+            organizerRepository.findById(session.getOrganizer().getId()).ifPresent(session::setOrganizer);
+        }
         sessionRepository.save(session);
         return "Session saved successfully";
     }
@@ -41,10 +55,20 @@ public class SessionService {
         existing.setStatus(updatedSession.getStatus());
         existing.setTopic(updatedSession.getTopic());
         existing.setStartTime(updatedSession.getStartTime());
-        existing.setMemberGroup(updatedSession.getMemberGroup());
-        existing.setOrganizer(updatedSession.getOrganizer());
-        sessionRepository.save(existing);
 
+        if (updatedSession.getMemberGroup() != null && updatedSession.getMemberGroup().getId() != null) {
+            memberGroupRepository.findById(updatedSession.getMemberGroup().getId()).ifPresent(existing::setMemberGroup);
+        } else {
+            existing.setMemberGroup(updatedSession.getMemberGroup());
+        }
+
+        if (updatedSession.getOrganizer() != null && updatedSession.getOrganizer().getId() != null) {
+            organizerRepository.findById(updatedSession.getOrganizer().getId()).ifPresent(existing::setOrganizer);
+        } else {
+            existing.setOrganizer(updatedSession.getOrganizer());
+        }
+
+        sessionRepository.save(existing);
         return "Session updated successfully";
     }
 
