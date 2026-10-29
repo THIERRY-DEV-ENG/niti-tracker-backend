@@ -10,8 +10,7 @@ import java.util.UUID;
 
 @Repository
 public interface MemberGroupRepository extends JpaRepository<MemberGroup, UUID> {
-    List<MemberGroup> findByOrganizationNameIgnoreCaseOrderByGroupNameAsc(String organizationName);
-
-    @Query("SELECT DISTINCT s.memberGroup FROM Session s WHERE s.organizer.id = :organizerId")
-    List<MemberGroup> findMemberGroupsByOrganizerId(@Param("organizerId") UUID organizerId);
+ List<MemberGroup> findByOrganizationNameIgnoreCaseOrderByGroupNameAsc(String organizationName);
+ @Query("SELECT DISTINCT s.memberGroup FROM Session s WHERE s.organizer.id = :organizerId")
+ List<MemberGroup> findMemberGroupsByOrganizerId(@Param("organizerId") UUID organizerId);
 }
