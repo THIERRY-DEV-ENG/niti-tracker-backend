@@ -1,5 +1,5 @@
 package rw.auca.niti_tracker.controller;
-
+import java.time.LocalDate;
 import rw.auca.niti_tracker.entity.SessionStatus;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -65,5 +65,12 @@ public class SessionController {
       @GetMapping("/by-status")
     public ResponseEntity<List<Session>> getSessionsByStatus(@RequestParam SessionStatus status) {
         return ResponseEntity.ok(sessionService.getSessionsByStatus(status));
+    }
+
+@GetMapping("/between")
+public ResponseEntity<List<Session>> getSessionsBetween(@RequestParam String start, @RequestParam String end) {
+LocalDate startDate = LocalDate.parse(start);
+LocalDate endDate = LocalDate.parse(end);
+return ResponseEntity.ok(sessionService.getSessionsBetween(startDate, endDate));
     }
 }
