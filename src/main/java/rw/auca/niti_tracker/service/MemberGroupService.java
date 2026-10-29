@@ -3,6 +3,7 @@ package rw.auca.niti_tracker.service;
 import org.springframework.stereotype.Service;
 import rw.auca.niti_tracker.entity.MemberGroup;
 import rw.auca.niti_tracker.repository.MemberGroupRepository;
+import rw.auca.niti_tracker.repository.OrganizerRepository;
 
 import java.util.List;
 import java.util.Optional;
@@ -12,9 +13,11 @@ import java.util.UUID;
 public class MemberGroupService {
 
     private final MemberGroupRepository memberGroupRepository;
+    private final OrganizerRepository organizerRepository;
 
-    public MemberGroupService(MemberGroupRepository memberGroupRepository) {
+    public MemberGroupService(MemberGroupRepository memberGroupRepository, OrganizerRepository organizerRepository) {
         this.memberGroupRepository = memberGroupRepository;
+        this.organizerRepository = organizerRepository;
     }
 
     public String saveMemberGroup(MemberGroup memberGroup) {
@@ -58,5 +61,12 @@ public class MemberGroupService {
 
     public List<MemberGroup> getMemberGroupsByOrganizationName(String organizationName) {
         return memberGroupRepository.findByOrganizationNameIgnoreCaseOrderByGroupNameAsc(organizationName);
+    }
+
+    public Optional<List<MemberGroup>> getMemberGroupsByOrganizer(UUID organizerId) {
+        if (!organizerRepository.existsById(organizerId)) {
+            return Optional.empty();
+        }
+        return Optional.of(memberGroupRepository.findMemberGroupsByOrganizerId(organizerId));
     }
 }
