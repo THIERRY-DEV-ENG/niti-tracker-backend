@@ -1,4 +1,5 @@
 package rw.auca.niti_tracker.service;
+import java.time.LocalDate;
 import rw.auca.niti_tracker.entity.SessionStatus;
 import org.springframework.stereotype.Service;
 import rw.auca.niti_tracker.entity.Session;
@@ -83,8 +84,14 @@ public class SessionService {
         return "Session deleted successfully";
     }
 
-      public List<Session> getSessionsByStatus(SessionStatus status) {
+public List<Session> getSessionsByStatus(SessionStatus status) {
         return sessionRepository.findByStatusOrderBySessionDateAsc(status);
+    }
+    
+
+
+public List<Session> getSessionsBetween(LocalDate start, LocalDate end) {
+        return sessionRepository.findBySessionDateBetweenOrderBySessionDateAsc(start, end);
     }
 
 
