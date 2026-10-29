@@ -1,10 +1,11 @@
 package rw.auca.niti_tracker.service;
-
+import rw.auca.niti_tracker.entity.SessionStatus;
 import org.springframework.stereotype.Service;
 import rw.auca.niti_tracker.entity.Session;
 import rw.auca.niti_tracker.repository.MemberGroupRepository;
 import rw.auca.niti_tracker.repository.OrganizerRepository;
 import rw.auca.niti_tracker.repository.SessionRepository;
+
 
 import java.util.List;
 import java.util.Optional;
@@ -81,4 +82,10 @@ public class SessionService {
         sessionRepository.delete(existingOpt.get());
         return "Session deleted successfully";
     }
+
+      public List<Session> getSessionsByStatus(SessionStatus status) {
+        return sessionRepository.findByStatusOrderBySessionDateAsc(status);
+    }
+
+
 }
