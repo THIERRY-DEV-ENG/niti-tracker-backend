@@ -53,4 +53,8 @@ public class VenueService {
         venueRepository.delete(existingVenueOpt.get());
         return "Venue deleted successfully";
     }
+
+    public List<Venue> getFreeVenues() {
+        return venueRepository.findFreeVenues();
+    }
 }
