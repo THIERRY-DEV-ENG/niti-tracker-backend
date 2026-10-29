@@ -28,6 +28,16 @@ public class SessionService {
     }
 
     public String saveSession(Session session) {
+        if (session.getSessionDate() != null && session.getSessionDate().isBefore(LocalDate.now())) {
+            return "Session date cannot be in the past";
+        }
+        if (session.getOrganizer() != null && session.getOrganizer().getId() != null && session.getSessionDate() != null) {
+            boolean conflict = sessionRepository.existsByOrganizerIdAndSessionDateAndStatusNot(session.getOrganizer().getId(), session.getSessionDate(), SessionStatus.CALLED_OFF);
+            if (conflict) {
+                return "Organizer already runs a session on that date";
+            }
+        }
+        session.setStatus(SessionStatus.PLANNED);
         if (session.getMemberGroup() != null && session.getMemberGroup().getId() != null) {
             memberGroupRepository.findById(session.getMemberGroup().getId()).ifPresent(session::setMemberGroup);
         }

@@ -10,6 +10,10 @@ import java.util.UUID;
 
 @Repository
 public interface SessionRepository extends JpaRepository<Session, UUID> {
-    List<Session>findByStatusOrderBySessionDateAsc(SessionStatus status);
+    List<Session> findByStatusOrderBySessionDateAsc(SessionStatus status);
+
     List<Session> findBySessionDateBetweenOrderBySessionDateAsc(LocalDate start, LocalDate end);
+
+    boolean existsByOrganizerIdAndSessionDateAndStatusNot(UUID organizerId, LocalDate sessionDate, SessionStatus status);
+
 }

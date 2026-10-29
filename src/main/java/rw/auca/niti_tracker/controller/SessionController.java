@@ -24,7 +24,13 @@ public class SessionController {
     @PostMapping("/save")
     public ResponseEntity<String> saveSession(@RequestBody Session session) {
         String message = sessionService.saveSession(session);
-        return new ResponseEntity<>(message, HttpStatus.CREATED);
+        if (message.equals("Session saved successfully")) {
+            return new ResponseEntity<>(message, HttpStatus.CREATED);
+        } else if (message.equals("Organizer already runs a session on that date")) {
+            return ResponseEntity.status(HttpStatus.CONFLICT).body(message);
+        } else {
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(message);
+        }
     }
 
     @GetMapping("/all")
