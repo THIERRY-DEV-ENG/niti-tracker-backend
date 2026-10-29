@@ -79,4 +79,16 @@ LocalDate startDate = LocalDate.parse(start);
 LocalDate endDate = LocalDate.parse(end);
 return ResponseEntity.ok(sessionService.getSessionsBetween(startDate, endDate));
     }
+
+    @PatchMapping("/{id}/status")
+    public ResponseEntity<String> changeStatus(@PathVariable UUID id, @RequestParam SessionStatus status) {
+        String message = sessionService.changeStatus(id, status);
+        if (message.equals("Session status updated successfully")) {
+            return ResponseEntity.ok(message);
+        } else if (message.equals("The session with that id does not exist")) {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
+        } else {
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(message);
+        }
+    }
 }

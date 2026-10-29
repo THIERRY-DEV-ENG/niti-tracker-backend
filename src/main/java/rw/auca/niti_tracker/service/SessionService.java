@@ -64,7 +64,6 @@ public class SessionService {
 
         Session existing = existingOpt.get();
         existing.setSessionDate(updatedSession.getSessionDate());
-        existing.setStatus(updatedSession.getStatus());
         existing.setTopic(updatedSession.getTopic());
         existing.setStartTime(updatedSession.getStartTime());
 
@@ -104,5 +103,28 @@ public List<Session> getSessionsBetween(LocalDate start, LocalDate end) {
         return sessionRepository.findBySessionDateBetweenOrderBySessionDateAsc(start, end);
     }
 
+    public String changeStatus(UUID id, SessionStatus newStatus) {
+        Optional<Session> existingOpt = sessionRepository.findById(id);
+        if (existingOpt.isEmpty()) {
+            return "The session with that id does not exist";
+        }
+
+        Session session = existingOpt.get();
+        SessionStatus current = session.getStatus();
+
+        if (current == SessionStatus.PLANNED && (newStatus == SessionStatus.OPEN || newStatus == SessionStatus.CALLED_OFF)) {
+            session.setStatus(newStatus);
+            sessionRepository.save(session);
+            return "Session status updated successfully";
+        }
+
+        if (current == SessionStatus.OPEN && (newStatus == SessionStatus.CLOSED || newStatus == SessionStatus.CALLED_OFF)) {
+            session.setStatus(newStatus);
+            sessionRepository.save(session);
+            return "Session status updated successfully";
+        }
+
+        return "Cannot change status from " + current + " to " + newStatus;
+    }
 
 }
