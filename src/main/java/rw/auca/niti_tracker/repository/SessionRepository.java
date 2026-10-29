@@ -7,5 +7,5 @@ import java.util.UUID;
 
 @Repository
 public interface SessionRepository extends JpaRepository<Session, UUID> {
-    
+    List<Session>findByStatusOrderBySessionDateAsc(SessionStatus status);
 }
