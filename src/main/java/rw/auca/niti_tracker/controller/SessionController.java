@@ -1,5 +1,6 @@
 package rw.auca.niti_tracker.controller;
 
+import rw.auca.niti_tracker.entity.SessionStatus;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -60,5 +61,9 @@ public class SessionController {
         } else {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
         }
+    }
+      @GetMapping("/by-status")
+    public ResponseEntity<List<Session>> getSessionsByStatus(@RequestParam SessionStatus status) {
+        return ResponseEntity.ok(sessionService.getSessionsByStatus(status));
     }
 }
