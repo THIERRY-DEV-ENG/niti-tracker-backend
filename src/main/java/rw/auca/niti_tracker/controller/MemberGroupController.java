@@ -66,4 +66,14 @@ public class MemberGroupController {
     public ResponseEntity<List<MemberGroup>> getMemberGroupsByOrganizationName(@RequestParam String organizationName) {
         return ResponseEntity.ok(memberGroupService.getMemberGroupsByOrganizationName(organizationName));
     }
+
+    @GetMapping("/of-organizer/{organizerId}")
+    public ResponseEntity<?> getMemberGroupsByOrganizer(@PathVariable UUID organizerId) {
+        Optional<List<MemberGroup>> groups = memberGroupService.getMemberGroupsByOrganizer(organizerId);
+        if (groups.isPresent()) {
+            return ResponseEntity.ok(groups.get());
+        } else {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body("The organizer with that id does not exist");
+        }
+    }
 }
