@@ -61,4 +61,9 @@ public class CourseController {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
         }
     }
+
+    @GetMapping("/unused")
+    public ResponseEntity<List<Course>> getUnusedCourses() {
+        return ResponseEntity.ok(courseService.getUnusedCourses());
+    }
 }
