@@ -92,4 +92,11 @@ public class OrganizerService {
         organizerRepository.delete(existingOpt.get());
         return "Organizer deleted successfully";
     }
+
+
+
+
+     public List<Organizer> getOrganizersByCourse(String name) {
+        return organizerRepository.findByCourseName(name);
+    }
 }
