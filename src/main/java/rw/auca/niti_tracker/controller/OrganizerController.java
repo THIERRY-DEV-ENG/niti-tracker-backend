@@ -61,4 +61,8 @@ public class OrganizerController {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
         }
     }
+    @GetMapping("/by-course")
+    public ResponseEntity<List<Organizer>> getOrganizersByCourse(@RequestParam String name) {
+        return ResponseEntity.ok(organizerService.getOrganizersByCourse(name));
+    } 
 }
