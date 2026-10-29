@@ -64,5 +64,17 @@ public class OrganizerController {
     @GetMapping("/by-course")
     public ResponseEntity<List<Organizer>> getOrganizersByCourse(@RequestParam String name) {
         return ResponseEntity.ok(organizerService.getOrganizersByCourse(name));
-    } 
+    }
+
+    @PutMapping("/{organizerId}/courses/{courseId}")
+    public ResponseEntity<String> addCourse(@PathVariable UUID organizerId, @PathVariable UUID courseId) {
+        String message = organizerService.addCourse(organizerId, courseId);
+        if (message.equals("Course added to the organizer")) {
+            return ResponseEntity.ok(message);
+        } else if (message.equals("The organizer already has that course")) {
+            return ResponseEntity.status(HttpStatus.CONFLICT).body(message);
+        } else {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
+        }
+    }
 }

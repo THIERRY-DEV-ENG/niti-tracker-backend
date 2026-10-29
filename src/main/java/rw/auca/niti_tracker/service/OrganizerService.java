@@ -99,4 +99,33 @@ public class OrganizerService {
      public List<Organizer> getOrganizersByCourse(String name) {
         return organizerRepository.findByCourseName(name);
     }
+
+    public String addCourse(UUID organizerId, UUID courseId) {
+        Optional<Organizer> orgOpt = organizerRepository.findById(organizerId);
+        if (orgOpt.isEmpty()) {
+            return "The organizer with that id does not exist";
+        }
+
+        Optional<Course> courseOpt = courseRepository.findById(courseId);
+        if (courseOpt.isEmpty()) {
+            return "That course does not exist";
+        }
+
+        Organizer organizer = orgOpt.get();
+        Course course = courseOpt.get();
+
+        if (organizer.getCourses() == null) {
+            organizer.setCourses(new ArrayList<>());
+        }
+
+        for (Course c : organizer.getCourses()) {
+            if (c.getId().equals(courseId)) {
+                return "The organizer already has that course";
+            }
+        }
+
+        organizer.getCourses().add(course);
+        organizerRepository.save(organizer);
+        return "Course added to the organizer";
+    }
 }
