@@ -61,4 +61,9 @@ public class VenueController {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
         }
     }
+
+    @GetMapping("/free")
+    public ResponseEntity<List<Venue>> getFreeVenues() {
+        return ResponseEntity.ok(venueService.getFreeVenues());
+    }
 }
