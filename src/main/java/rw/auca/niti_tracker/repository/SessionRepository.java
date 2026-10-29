@@ -1,5 +1,7 @@
 package rw.auca.niti_tracker.repository;
 
+import rw.auca.niti_tracker.entity.SessionStatus;
+import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 import rw.auca.niti_tracker.entity.Session;
