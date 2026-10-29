@@ -52,4 +52,8 @@ public class CourseService {
         courseRepository.delete(existingCourseOpt.get());
         return "Course deleted successfully";
     }
+
+    public List<Course> getUnusedCourses() {
+        return courseRepository.findUnusedCourses();
+    }
 }
