@@ -61,4 +61,9 @@ public class MemberGroupController {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
         }
     }
+
+    @GetMapping("/by-organization-name")
+    public ResponseEntity<List<MemberGroup>> getMemberGroupsByOrganizationName(@RequestParam String organizationName) {
+        return ResponseEntity.ok(memberGroupService.getMemberGroupsByOrganizationName(organizationName));
+    }
 }

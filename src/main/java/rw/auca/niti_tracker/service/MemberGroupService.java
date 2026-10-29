@@ -55,4 +55,8 @@ public class MemberGroupService {
         memberGroupRepository.delete(existingOpt.get());
         return "Member group deleted successfully";
     }
+
+    public List<MemberGroup> getMemberGroupsByOrganizationName(String organizationName) {
+        return memberGroupRepository.findByOrganizationNameIgnoreCaseOrderByGroupNameAsc(organizationName);
+    }
 }
