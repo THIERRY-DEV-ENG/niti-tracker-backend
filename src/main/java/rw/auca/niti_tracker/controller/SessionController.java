@@ -93,4 +93,9 @@ return ResponseEntity.ok(sessionService.getSessionsBetween(startDate, endDate));
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(message);
         }
     }
+
+    @GetMapping("/stats/by-status")
+    public ResponseEntity<List<Object[]>> getSessionStatsByStatus() {
+        return ResponseEntity.ok(sessionService.getSessionStatsByStatus());
+    }
 }

@@ -136,4 +136,8 @@ public List<Session> getSessionsBetween(LocalDate start, LocalDate end) {
         return "Cannot change status from " + current + " to " + newStatus;
     }
 
+    public List<Object[]> getSessionStatsByStatus() {
+        return sessionRepository.countSessionsByStatus();
+    }
+
 }

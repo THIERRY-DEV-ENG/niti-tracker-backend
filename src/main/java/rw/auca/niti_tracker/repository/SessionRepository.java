@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import rw.auca.niti_tracker.entity.SessionStatus;
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
 import rw.auca.niti_tracker.entity.Session;
 import java.util.UUID;
@@ -16,4 +17,6 @@ public interface SessionRepository extends JpaRepository<Session, UUID> {
 
     boolean existsByOrganizerIdAndSessionDateAndStatusNot(UUID organizerId, LocalDate sessionDate, SessionStatus status);
 
+    @Query("SELECT s.status, COUNT(s) FROM Session s GROUP BY s.status")
+    List<Object[]> countSessionsByStatus();
 }
