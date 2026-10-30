@@ -1,0 +1,1424 @@
+﻿{
+    "info":  {
+                 "_postman_id":  "df35c230-aa60-4478-bc9d-cb218aa32f46",
+                 "name":  "Niti Tracker",
+                 "schema":  "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+                 "_exporter_id":  "50024313",
+                 "_collection_link":  "https://go.postman.co/collection/50024313-df35c230-aa60-4478-bc9d-cb218aa32f46?source=collection_link"
+             },
+    "item":  [
+                 {
+                     "name":  "Step 0 - Prepare Data",
+                     "item":  [
+                                  {
+                                      "name":  "POST 0.2 - Save Course (Mobile Programming)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"name\": \"Mobile Programming\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/courses/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "courses",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.3 - Save Course (Database Systems)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"name\": \"Database Systems\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/courses/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "courses",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.4 - Save Course (Computer Networks)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"name\": \"Computer Networks\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/courses/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "courses",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.5 - Save Venue 201",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"roomNumber\": 201,\r\n  \"name\": \"Software Lab\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/venues/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "venues",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.6 - Save Venue 202",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Accept-Charset",
+                                                                         "value":  "",
+                                                                         "disabled":  true
+                                                                     }
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"roomNumber\": 202,\r\n  \"name\": \"Network Lab\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/venues/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "venues",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.7 - Save Venue 203",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"roomNumber\": 203,\r\n  \"name\": \"Multimedia Hall\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/venues/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "venues",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.8 - Save Venue 204 (Free Venue)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"roomNumber\": 204,\r\n  \"name\": \"Conference Hall\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/venues/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "venues",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.9 - Save MemberGroup GRP-WT-A (AUCA)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"groupName\": \"Web Tech Cohort A\",\r\n  \"organizationName\": \"AUCA\",\r\n  \"groupCode\": \"GRP-WT-A\",\r\n  \"contactEmail\": \"wt-a@auca.ac.rw\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/member-groups/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "member-groups",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.10 - Save MemberGroup GRP-WT-B (AUCA)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"groupName\": \"Web Tech Cohort B\",\r\n  \"organizationName\": \"AUCA\",\r\n  \"groupCode\": \"GRP-WT-B\",\r\n  \"contactEmail\": \"wt-b@auca.ac.rw\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/member-groups/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "member-groups",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.11 - Save MemberGroup GRP-MOB",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"groupName\": \"Mobile Dev Cohort\",\r\n  \"organizationName\": \"University of Rwanda\",\r\n  \"groupCode\": \"GRP-MOB\",\r\n  \"contactEmail\": \"mob@ur.ac.rw\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/member-groups/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "member-groups",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.12 - Save MemberGroup GRP-DB",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"groupName\": \"Database Systems Cohort\",\r\n  \"organizationName\": \"Carnegie Mellon\",\r\n  \"groupCode\": \"GRP-DB\",\r\n  \"contactEmail\": \"db@cmu.ac.rw\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/member-groups/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "member-groups",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.13 - Save MemberGroup GRP-NET",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"groupName\": \"Network Security Team\",\r\n  \"organizationName\": \"IPRC Kigali\",\r\n  \"groupCode\": \"GRP-NET\",\r\n  \"contactEmail\": \"net@iprc.ac.rw\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/member-groups/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "member-groups",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.15 - Save Organizer 2 (Venue 202, 1 Course)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"firstName\": \"Alice\",\r\n  \"lastName\": \"Mugeni\",\r\n  \"email\": \"alice.mugeni@auca.ac.rw\",\r\n  \"venue\": {\r\n    \"id\": \"005be584-0c3c-49ac-9035-392b67232717\"\r\n  },\r\n  \"courses\": [\r\n    { \"id\": \"bcdf822a-a140-4d84-a2b2-5e749d35f279\" }\r\n  ]\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/organizers/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "organizers",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.16 - Save Organizer 3 (Venue 203, 0 Courses)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"firstName\": \"Jean\",\r\n  \"lastName\": \"Hakizimana\",\r\n  \"email\": \"jean.hakizimana@auca.ac.rw\",\r\n  \"venue\": {\r\n    \"id\": \"cf8d2205-64ee-48d2-8570-44b22ef1162d\"\r\n  },\r\n  \"courses\": []\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/organizers/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "organizers",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.17 - Save Session 1 (CLOSED)New Request",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-10-05\",\r\n  \"status\": \"CLOSED\",\r\n  \"topic\": \"HTML5 and Modern CSS Grid\",\r\n  \"startTime\": \"09:00\",\r\n  \"memberGroup\": { \"id\": \"44d9a475-6a18-4bb1-a94d-d81a2163f5b1\" },\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.18 - Save Session 2 (CLOSED)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-10-12\",\r\n  \"status\": \"CLOSED\",\r\n  \"topic\": \"JavaScript DOM and Events\",\r\n  \"startTime\": \"10:30\",\r\n  \"memberGroup\": { \"id\": \"44d9a475-6a18-4bb1-a94d-d81a2163f5b1\" },\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.19 - Save Session 3 (OPEN, Date 2026-10-20)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-10-20\",\r\n  \"status\": \"OPEN\",\r\n  \"topic\": \"Spring Boot REST Fundamentals\",\r\n  \"startTime\": \"08:30\",\r\n  \"memberGroup\": { \"id\": \"d13c929b-f067-4ce1-b502-1341cc7f0387\" },\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.20 - Save Session 4 (CALLED_OFF, Date 2026-10-20, Same Organizer)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-10-20\",\r\n  \"status\": \"CALLED_OFF\",\r\n  \"topic\": \"Advanced JPA Criteria API\",\r\n  \"startTime\": \"14:00\",\r\n  \"memberGroup\": { \"id\": \"44d9a475-6a18-4bb1-a94d-d81a2163f5b1\" },\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.22 - Save Session 6 (PLANNED)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-10-28\",\r\n  \"status\": \"PLANNED\",\r\n  \"topic\": \"Relational Data Modeling\",\r\n  \"startTime\": \"15:00\",\r\n  \"memberGroup\": { \"id\": \"9027887a-85cf-48b7-90ce-008dac031dae\" },\r\n  \"organizer\": { \"id\": \"40458dd9-4470-43d8-8516-874f6979f1f3\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.23 - Save Session 7 (PLANNED)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-11-04\",\r\n  \"status\": \"PLANNED\",\r\n  \"topic\": \"Android Architecture and Jetpack\",\r\n  \"startTime\": \"09:00\",\r\n  \"memberGroup\": { \"id\": \"00d24a84-461b-4bf1-972c-3df9a12ef75c\" },\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.24 - Save Session 8 (PLANNED)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-11-10\",\r\n  \"status\": \"PLANNED\",\r\n  \"topic\": \"Full-Stack Security with OAuth2\",\r\n  \"startTime\": \"13:30\",\r\n  \"memberGroup\": { \"id\": \"44d9a475-6a18-4bb1-a94d-d81a2163f5b1\" },\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.25 - Save Session 9 (PLANNED)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-11-18\",\r\n  \"status\": \"PLANNED\",\r\n  \"topic\": \"Kotlin Coroutines \u0026 Flow\",\r\n  \"startTime\": \"10:00\",\r\n  \"memberGroup\": { \"id\": \"00d24a84-461b-4bf1-972c-3df9a12ef75c\" },\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.26 - Save Session 10 (PLANNED)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-11-25\",\r\n  \"status\": \"PLANNED\",\r\n  \"topic\": \"Microservices Communication\",\r\n  \"startTime\": \"16:00\",\r\n  \"memberGroup\": { \"id\": \"6d8873c3-d34c-42ba-b2c8-6a8799fdcf20\" },\r\n  \"organizer\": { \"id\": \"50a453c2-a243-4d0a-9d25-492c7cb082ec\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.1 - Save Course (Web Technology)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"name\": \"Computer Networks\"\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/courses/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "courses",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.21 - Save Session 5 (OPEN)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-10-25\",\r\n  \"status\": \"OPEN\",\r\n  \"topic\": \"PostgreSQL Indexing and Optimization\",\r\n  \"startTime\": \"11:00\",\r\n  \"memberGroup\": { \"id\": \"9027887a-85cf-48b7-90ce-008dac031dae\" },\r\n  \"organizer\": { \"id\": \"40458dd9-4470-43d8-8516-874f6979f1f3\" }\r\n}\r\n",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "POST 0.14 - Save Organizer 1 (Holds 2 Courses, Venue 201)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\n  \"firstName\": \"Eric\",\n  \"lastName\": \"Manzi\",\n  \"email\": \"eric.manzi@auca.ac.rw\",\n  \"venue\": {\n    \"id\": \"bc880781-cd89-40fc-85cd-b0dfd7e9cd05\"\n  },\n  \"courses\": [\n    { \"id\": \"40614dd9-363b-4329-8d3f-e016105f4160\" },\n    { \"id\": \"0a7086df-f1ec-4682-890d-bfc6ce5cec5e\" }\n  ]\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/organizers/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "organizers",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Part B - Derived Queries",
+                     "item":  [
+                                  {
+                                      "name":  "GET B1 - Find member groups by organizationName",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "disabled":  true
+                                                                     }
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/member-groups/by-organization-name?organizationName=auca",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "member-groups",
+                                                                               "by-organization-name"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "organizationName",
+                                                                                    "value":  "auca"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "GET B2 - Sessions by status",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/by-status?status=PLANNED",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "by-status"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "status",
+                                                                                    "value":  "PLANNED"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "GET B3 - Sessions in a date range",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/between?start=2026-10-01\u0026end=2026-10-31",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "between"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "start",
+                                                                                    "value":  "2026-10-01"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "end",
+                                                                                    "value":  "2026-10-31"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Part C - JPQL with Joins",
+                     "item":  [
+                                  {
+                                      "name":  "GET C1 - Organizers by course",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/organizers/by-course?name=web",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "organizers",
+                                                                               "by-course"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "name",
+                                                                                    "value":  "web"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "GET C2 - Free venues",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/venues/free",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "venues",
+                                                                               "free"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "GET C3 - Courses nobody holds",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/courses/unused",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "courses",
+                                                                               "unused"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "GET C4 - Member groups of an organizer",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/member-groups/of-organizer/d7c445c3-add9-4eb3-be8d-a835bda38608",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "member-groups",
+                                                                               "of-organizer",
+                                                                               "d7c445c3-add9-4eb3-be8d-a835bda38608"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Part D: Business Rules",
+                     "item":  [
+                                  {
+                                      "name":  "D1 - Safe saving",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"sessionDate\": \"2026-12-22\",\r\n  \"topic\": \"Spring Security Implementation\",\r\n  \"startTime\": \"10:00\",\r\n  \"status\": \"OPEN\",\r\n  \"organizer\": { \"id\": \"d7c445c3-add9-4eb3-be8d-a835bda38608\" },\r\n  \"memberGroup\": { \"id\": \"44d9a475-6a18-4bb1-a94d-d81a2163f5b1\" }\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/save",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "save"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "D2 - Status flow",
+                                      "request":  {
+                                                      "method":  "PATCH",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/9ffad2be-2407-44df-b9f7-f1d4fdc054c4/status?status=CLOSED",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "9ffad2be-2407-44df-b9f7-f1d4fdc054c4",
+                                                                               "status"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "status",
+                                                                                    "value":  "CLOSED"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "D3 - Add one course to an organizer",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/organizers/50a453c2-a243-4d0a-9d25-492c7cb082ec/courses/a28e690f-3ce0-45a3-ad59-962070024885",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "organizers",
+                                                                               "50a453c2-a243-4d0a-9d25-492c7cb082ec",
+                                                                               "courses",
+                                                                               "a28e690f-3ce0-45a3-ad59-962070024885"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "D4 - Move an organizer to another venue",
+                                      "request":  {
+                                                      "method":  "PATCH",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/organizers/40458dd9-4470-43d8-8516-874f6979f1f3/venue?roomNumber=201",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "organizers",
+                                                                               "40458dd9-4470-43d8-8516-874f6979f1f3",
+                                                                               "venue"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "roomNumber",
+                                                                                    "value":  "201"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Part E: AttendanceEntry",
+                     "item":  [
+                                  {
+                                      "name":  "E1 - Write an attendance entry",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n  \"memberName\": \"Aline Uwimana\",\r\n  \"remark\": \"Checked in on time\",\r\n  \"minutesPresent\": 90\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               },
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/attendance-entries/save?sessionId=9ffad2be-2407-44df-b9f7-f1d4fdc054c4",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "attendance-entries",
+                                                                               "save"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "sessionId",
+                                                                                    "value":  "9ffad2be-2407-44df-b9f7-f1d4fdc054c4"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "E2 - Attendance entry history of a member group",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/attendance-entries/member-group/GRP-WT-A",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "attendance-entries",
+                                                                               "member-group",
+                                                                               "GRP-WT-A"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "E3 - Delete and protect",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/attendance-entries/delete/ed163933-ab7d-4d31-bd0e-16290971dd1c",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "attendance-entries",
+                                                                               "delete",
+                                                                               "ed163933-ab7d-4d31-bd0e-16290971dd1c"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Part F: reports and bulk updates",
+                     "item":  [
+                                  {
+                                      "name":  "F1 - Sessions per status",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/stats/by-status",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "stats",
+                                                                               "by-status"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "F2 - Organizer is absent",
+                                      "request":  {
+                                                      "method":  "PATCH",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "url":  {
+                                                                  "raw":  "http://localhost:8080/api/sessions/cancel-day?organizerId=d7c445c3-add9-4eb3-be8d-a835bda38608\u0026date=2026-10-20",
+                                                                  "protocol":  "http",
+                                                                  "host":  [
+                                                                               "localhost"
+                                                                           ],
+                                                                  "port":  "8080",
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sessions",
+                                                                               "cancel-day"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "organizerId",
+                                                                                    "value":  "d7c445c3-add9-4eb3-be8d-a835bda38608"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "date",
+                                                                                    "value":  "2026-10-20"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 }
+             ]
+}
