@@ -3,6 +3,7 @@ package rw.auca.niti_tracker.service;
 import org.springframework.stereotype.Service;
 import rw.auca.niti_tracker.entity.Course;
 import rw.auca.niti_tracker.entity.Organizer;
+import rw.auca.niti_tracker.entity.Venue;
 import rw.auca.niti_tracker.repository.CourseRepository;
 import rw.auca.niti_tracker.repository.OrganizerRepository;
 import rw.auca.niti_tracker.repository.VenueRepository;
@@ -127,5 +128,27 @@ public class OrganizerService {
         organizer.getCourses().add(course);
         organizerRepository.save(organizer);
         return "Course added to the organizer";
+    }
+
+    public String moveVenue(UUID organizerId, int roomNumber) {
+        Optional<Organizer> orgOpt = organizerRepository.findById(organizerId);
+        if (orgOpt.isEmpty()) {
+            return "The organizer with that id does not exist";
+        }
+
+        Optional<Venue> venueOpt = venueRepository.findByRoomNumber(roomNumber);
+        if (venueOpt.isEmpty()) {
+            return "The venue with that roomNumber does not exist";
+        }
+
+        Venue venue = venueOpt.get();
+        if (organizerRepository.existsByVenue(venue)) {
+            return "That venue is taken by another organizer";
+        }
+
+        Organizer organizer = orgOpt.get();
+        organizer.setVenue(venue);
+        organizerRepository.save(organizer);
+        return "Venue changed successfully";
     }
 }
