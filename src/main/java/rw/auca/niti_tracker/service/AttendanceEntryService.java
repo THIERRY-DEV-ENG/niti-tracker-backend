@@ -53,6 +53,10 @@ public class AttendanceEntryService {
         return attendanceEntryRepository.findBySessionId(sessionId);
     }
 
+    public List<AttendanceEntry> getAttendanceHistoryByMemberGroup(String groupCode) {
+        return attendanceEntryRepository.findByMemberGroupCode(groupCode);
+    }
+
     public String deleteAttendanceEntry(UUID id) {
         Optional<AttendanceEntry> existing = attendanceEntryRepository.findById(id);
         if (existing.isEmpty()) {

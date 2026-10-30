@@ -52,6 +52,11 @@ public class AttendanceEntryController {
         return ResponseEntity.ok(attendanceEntryService.getEntriesBySession(sessionId));
     }
 
+    @GetMapping("/member-group/{groupCode}")
+    public ResponseEntity<List<AttendanceEntry>> getAttendanceHistoryByMemberGroup(@PathVariable String groupCode) {
+        return ResponseEntity.ok(attendanceEntryService.getAttendanceHistoryByMemberGroup(groupCode));
+    }
+
     @DeleteMapping("/delete/{id}")
     public ResponseEntity<String> deleteAttendanceEntry(@PathVariable UUID id) {
         String message = attendanceEntryService.deleteAttendanceEntry(id);
