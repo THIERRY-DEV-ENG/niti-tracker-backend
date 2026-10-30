@@ -8,8 +8,6 @@ import java.util.UUID;
 
 @Repository
 public interface AttendanceEntryRepository extends JpaRepository<AttendanceEntry, UUID> {
-
     List<AttendanceEntry> findBySessionId(UUID sessionId);
 
 }
-
