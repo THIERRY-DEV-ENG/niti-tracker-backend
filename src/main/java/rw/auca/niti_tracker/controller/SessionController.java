@@ -64,6 +64,8 @@ public class SessionController {
         String message = sessionService.deleteSession(id);
         if (message.equals("Session deleted successfully")) {
             return ResponseEntity.ok(message);
+        } else if (message.equals("That session has attendance entries, delete them first")) {
+            return ResponseEntity.status(HttpStatus.CONFLICT).body(message);
         } else {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
         }

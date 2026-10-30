@@ -3,6 +3,7 @@ import java.time.LocalDate;
 import rw.auca.niti_tracker.entity.SessionStatus;
 import org.springframework.stereotype.Service;
 import rw.auca.niti_tracker.entity.Session;
+import rw.auca.niti_tracker.repository.AttendanceEntryRepository;
 import rw.auca.niti_tracker.repository.MemberGroupRepository;
 import rw.auca.niti_tracker.repository.OrganizerRepository;
 import rw.auca.niti_tracker.repository.SessionRepository;
@@ -18,13 +19,16 @@ public class SessionService {
     private final SessionRepository sessionRepository;
     private final MemberGroupRepository memberGroupRepository;
     private final OrganizerRepository organizerRepository;
+    private final AttendanceEntryRepository attendanceEntryRepository;
 
     public SessionService(SessionRepository sessionRepository,
                           MemberGroupRepository memberGroupRepository,
-                          OrganizerRepository organizerRepository) {
+                          OrganizerRepository organizerRepository,
+                          AttendanceEntryRepository attendanceEntryRepository) {
         this.sessionRepository = sessionRepository;
         this.memberGroupRepository = memberGroupRepository;
         this.organizerRepository = organizerRepository;
+        this.attendanceEntryRepository = attendanceEntryRepository;
     }
 
     public String saveSession(Session session) {
@@ -89,7 +93,12 @@ public class SessionService {
             return "The session with that id does not exist";
         }
 
-        sessionRepository.delete(existingOpt.get());
+        Session session = existingOpt.get();
+        if (attendanceEntryRepository.existsBySession(session)) {
+            return "That session has attendance entries, delete them first";
+        }
+
+        sessionRepository.delete(session);
         return "Session deleted successfully";
     }
 
