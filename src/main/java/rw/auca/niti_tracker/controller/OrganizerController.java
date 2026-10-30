@@ -77,4 +77,16 @@ public class OrganizerController {
             return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
         }
     }
+
+    @PatchMapping("/{organizerId}/venue")
+    public ResponseEntity<String> moveVenue(@PathVariable UUID organizerId, @RequestParam int roomNumber) {
+        String message = organizerService.moveVenue(organizerId, roomNumber);
+        if (message.equals("Venue changed successfully")) {
+            return ResponseEntity.ok(message);
+        } else if (message.equals("That venue is taken by another organizer")) {
+            return ResponseEntity.status(HttpStatus.CONFLICT).body(message);
+        } else {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(message);
+        }
+    }
 }
