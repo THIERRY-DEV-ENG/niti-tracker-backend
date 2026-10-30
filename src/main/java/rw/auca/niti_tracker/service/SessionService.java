@@ -2,6 +2,7 @@ package rw.auca.niti_tracker.service;
 import java.time.LocalDate;
 import rw.auca.niti_tracker.entity.SessionStatus;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 import rw.auca.niti_tracker.entity.Session;
 import rw.auca.niti_tracker.repository.AttendanceEntryRepository;
 import rw.auca.niti_tracker.repository.MemberGroupRepository;
@@ -138,6 +139,12 @@ public List<Session> getSessionsBetween(LocalDate start, LocalDate end) {
 
     public List<Object[]> getSessionStatsByStatus() {
         return sessionRepository.countSessionsByStatus();
+    }
+
+    @Transactional
+    public String cancelOrganizerSessionsOnDate(UUID organizerId, LocalDate date) {
+        int count = sessionRepository.cancelSessionsOnDate(organizerId, date);
+        return count + " sessions cancelled";
     }
 
 }

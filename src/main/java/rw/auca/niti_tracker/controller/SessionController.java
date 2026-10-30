@@ -98,4 +98,10 @@ return ResponseEntity.ok(sessionService.getSessionsBetween(startDate, endDate));
     public ResponseEntity<List<Object[]>> getSessionStatsByStatus() {
         return ResponseEntity.ok(sessionService.getSessionStatsByStatus());
     }
+
+    @PatchMapping("/cancel-day")
+    public ResponseEntity<String> cancelDay(@RequestParam UUID organizerId, @RequestParam String date) {
+        LocalDate sessionDate = LocalDate.parse(date);
+        return ResponseEntity.ok(sessionService.cancelOrganizerSessionsOnDate(organizerId, sessionDate));
+    }
 }
