@@ -3,9 +3,11 @@ package rw.auca.niti_tracker.service;
 import org.springframework.stereotype.Service;
 import rw.auca.niti_tracker.entity.AttendanceEntry;
 import rw.auca.niti_tracker.entity.Session;
+import rw.auca.niti_tracker.entity.SessionStatus;
 import rw.auca.niti_tracker.repository.AttendanceEntryRepository;
 import rw.auca.niti_tracker.repository.SessionRepository;
 
+import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -16,19 +18,25 @@ public class AttendanceEntryService {
     private final AttendanceEntryRepository attendanceEntryRepository;
     private final SessionRepository sessionRepository;
 
-    public AttendanceEntryService(AttendanceEntryRepository attendanceEntryRepository,SessionRepository sessionRepository){
+    public AttendanceEntryService(AttendanceEntryRepository attendanceEntryRepository,
+            SessionRepository sessionRepository) {
         this.attendanceEntryRepository = attendanceEntryRepository;
         this.sessionRepository = sessionRepository;
     }
 
-    public String saveAttendanceEntry(AttendanceEntry entry) {
-        if (entry.getSession() != null && entry.getSession().getId() != null) {
-            Optional<Session> sessionOpt = sessionRepository.findById(entry.getSession().getId());
-            if (sessionOpt.isEmpty()) {
-                return "The session with that id does not exist";
-            }
-            entry.setSession(sessionOpt.get());
+    public String saveAttendanceEntry(UUID sessionId, AttendanceEntry entry) {
+        Optional<Session> sessionOpt = sessionRepository.findById(sessionId);
+        if (sessionOpt.isEmpty()) {
+            return "The session with that id does not exist";
         }
+
+        Session session = sessionOpt.get();
+        if (session.getStatus() != SessionStatus.CLOSED) {
+            return "Attendance entries are only for CLOSED sessions";
+        }
+
+        entry.setSession(session);
+        entry.setRecordedDate(LocalDate.now());
         attendanceEntryRepository.save(entry);
         return "Attendance entry saved successfully";
     }
@@ -54,4 +62,3 @@ public class AttendanceEntryService {
         return "Attendance entry deleted successfully";
     }
 }
-
