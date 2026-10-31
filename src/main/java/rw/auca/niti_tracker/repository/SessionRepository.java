@@ -25,4 +25,8 @@ public interface SessionRepository extends JpaRepository<Session, UUID> {
     @Modifying
     @Query("UPDATE Session s SET s.status = rw.auca.niti_tracker.entity.SessionStatus.CALLED_OFF WHERE s.organizer.id = :organizerId AND s.sessionDate = :date AND s.status != rw.auca.niti_tracker.entity.SessionStatus.CLOSED")
     int cancelSessionsOnDate(@Param("organizerId") UUID organizerId, @Param("date") LocalDate date);
+
+    long countBySessionDate(LocalDate sessionDate);
+
+    long countByStatus(SessionStatus status);
 }
